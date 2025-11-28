@@ -10,6 +10,7 @@ echo "Stop postgres container"
 docker container stop postgres-dev
 echo "Stop redis container"
 docker container stop redis-dev
+docker container stop redis-dev
 echo "Stop nginx container"
 docker container stop nginx-dev
 
